@@ -1,6 +1,6 @@
 # Travaux Pratiques : Automatique Échantillonnée & Traitement Numérique du Signal
 
-**Wejden Ben Salah** · INSAT, Informatique Industrielle et Automatique (IIA), 3ème année · 2026-2027
+**Wejden Ben Salah** · INSAT, IIA3 · 2026-2027
 
 Comptes rendus des TP d'**Automatique Échantillonnée** et de **Traitement Numérique du Signal (TNS)**. Chaque TP a son propre dossier, avec :
 
